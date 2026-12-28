@@ -17,7 +17,7 @@ workflow; this repository only calls it.
 | `.github/workflows/checks.yml`       | Markdown and conventions checks, from `atdr/github-boilerplate`                                         |
 | `.github/workflows/pull-request.yml` | Checks the PR title is a conventional commit                                                            |
 | `.pre-commit-config.yaml`            | tex-fmt for `.tex`, `.cls` and `.sty` files (not `.bib`), Markdown checks, and the commit message check |
-| `.github/dependabot.yml`             | Opens a PR for each new major `atdr/latex-build` release and each `atdr/github-boilerplate` release     |
+| `.github/dependabot.yml`             | Opens PRs for new major `atdr/latex-build` releases, `atdr/github-boilerplate` releases and mdformat    |
 
 ## Settings
 
@@ -55,7 +55,8 @@ unedited. Change it there, not here, and check this copy with
 `compile.yml` calls `atdr/latex-build` at `@v1`, the Actions major-version
 convention, so 1.x releases apply here without a commit. Dependabot opens a PR
 for a new major version, and for each github-boilerplate release, whose
-workflows are pinned to exact tags.
+workflows are pinned to exact tags. It also bumps the mdformat hook pins in
+`.pre-commit-config.yaml`.
 
 ## Conventions
 
